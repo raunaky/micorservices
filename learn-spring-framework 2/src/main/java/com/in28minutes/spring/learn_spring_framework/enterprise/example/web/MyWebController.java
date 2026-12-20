@@ -1,4 +1,4 @@
-package com.in28minutes.spring.learn_spring_framework.enterprise.example;
+package com.in28minutes.spring.learn_spring_framework.enterprise.example.web;
 
 import com.in28minutes.spring.learn_spring_framework.enterprise.example.business.BusinessService;
 import org.springframework.beans.factory.annotation.Autowired;
